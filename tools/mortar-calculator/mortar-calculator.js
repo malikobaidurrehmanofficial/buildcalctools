@@ -83,7 +83,7 @@
     }
 
     const bagSize = parseInt($('.seg-control[data-group="bag"] .seg-btn.active').dataset.value) || 50;
-    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value) || 10;
+    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value);
 
     const wallVolume = wallArea * wallThick;
     const mortarWet = wallVolume * mortarFrac * (1 + wastage / 100);

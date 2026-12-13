@@ -8,7 +8,7 @@
 
   /* ── Constants ── */
   const MORTAR_VOLUME_FRACTION = 0.30;
-  const CEMENT_DENSITY_KG_M3  = 1500;
+  const CEMENT_DENSITY_KG_M3  = 1440;
   const DRY_VOLUME_FACTOR     = 1.33;
   const FT_TO_M  = 0.3048;
   const IN_TO_M  = 0.0254;

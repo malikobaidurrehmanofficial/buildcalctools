@@ -1,0 +1,4 @@
+# Deployment notes
+Primary URL: https://buildcalctools.site/ . Vercel configuration requests permanent host redirects for www and the Vercel hostname. Verify actual production behavior after deployment; dashboard settings can take precedence. Submit /sitemap.xml in Search Console. Keep the existing ads.txt publisher ID only if it belongs to your account.
+
+This revision contains 18 calculator pages and 12 guide pages. Existing calculator logic was largely retained; new tools use simplified input models. Some supplied content was condensed, and four missing guides reuse calculator explanations. Further work: reconcile all calculator UI options with explanatory text, test in browsers and on mobile, verify engineering assumptions and privacy/contact behavior, improve distinct guide content, and check actual HTTP status and indexing after deployment. No AdSense approval is guaranteed. No live deployment or browser interaction testing was performed.

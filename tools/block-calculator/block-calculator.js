@@ -106,9 +106,9 @@
       blockL = preset.l; blockH = preset.h; blockW = preset.w;
     }
 
-    const joint = parseFloat($('#jointThickness').value) || 15;
+    const joint = parseFloat($('#jointThickness').value);
     const doubleSkin = ($('.seg-control[data-group="skin"] .seg-btn.active') || {}).dataset.value === 'double';
-    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value) || 10;
+    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value);
 
     /* Mix ratio */
     const mixVal = $('#mixRatio').value;

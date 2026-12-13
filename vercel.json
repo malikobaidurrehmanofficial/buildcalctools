@@ -1,0 +1,27 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buildcalctools.site"
+        }
+      ],
+      "destination": "https://buildcalctools.site/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "buildcalctools.vercel.app"
+        }
+      ],
+      "destination": "https://buildcalctools.site/:path*",
+      "permanent": true
+    }
+  ]
+}

@@ -76,7 +76,7 @@
 
   function calculate() {
     const activeTab = $('.shape-tab.active').dataset.tab;
-    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value) || 5;
+    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value);
     const wastageFactor = 1 + wastage / 100;
 
     let totalBars = 0, totalLength = 0, totalWeight = 0;

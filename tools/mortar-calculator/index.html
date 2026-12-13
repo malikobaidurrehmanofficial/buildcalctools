@@ -1,212 +1,124 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mortar Calculator &#8212; Cement &amp; Sand for Brickwork &amp; Blockwork | BuildCalcTools</title>
-  <meta name="description" content="Free mortar calculator for brickwork, blockwork and stone walls. Calculate cement bags and sand volume for any mix ratio and wall area. Metric and imperial.">
-  <meta name="keywords" content="mortar calculator, cement sand mortar calculator, how much mortar for brickwork, mortar mix calculator, cement bags brickwork, mortar volume calculator Pakistan">
-  <link rel="canonical" href="https://buildcalctools.site/tools/mortar-calculator/">
-  <link rel="icon" href="../../assets/img/fav.png" type="image/png">
-  <meta property="og:title" content="Free Mortar Calculator &#8212; Cement &amp; Sand for Any Wall | BuildCalcTools">
-  <meta property="og:description" content="Calculate mortar volume, cement bags and sand for brickwork, blockwork and stone walls using any mix ratio.">
-  <meta property="og:url" content="https://buildcalctools.site/tools/mortar-calculator/">
-  <meta property="og:type" content="website">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mortar Volume Calculator","url":"https://buildcalctools.site/tools/mortar-calculator/","description":"Calculate mortar volume, cement bags and sand for brickwork, blockwork and stone walls using any cement-to-sand mix ratio.","applicationCategory":"UtilityApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate how much mortar I need?","acceptedAnswer":{"@type":"Answer","text":"Mortar volume is approximately 30% of the total wall volume for brickwork and 25% for blockwork. Calculate wall volume (area x thickness), multiply by the mortar fraction, then add 10-15% wastage. Use the dry volume factor of 1.33 to find actual material quantities."}},{"@type":"Question","name":"How much mortar do I need per brick?","acceptedAnswer":{"@type":"Answer","text":"For standard Pakistani bricks (9x4.5x3 inches) with 10mm joints, approximately 0.3 cubic metres of mortar is needed per 1000 bricks, or about 0.0003 cubic metres per brick."}},{"@type":"Question","name":"What is the best mortar mix ratio for brickwork?","acceptedAnswer":{"@type":"Answer","text":"For general brickwork above damp-proof course, a 1:5 cement-to-sand ratio is standard. For structural walls and below DPC, use 1:4 or 1:3. For internal non-load-bearing partitions, 1:6 is acceptable."}},{"@type":"Question","name":"How many bags of cement per cubic metre of mortar?","acceptedAnswer":{"@type":"Answer","text":"For 1:5 mortar mix, one cubic metre requires approximately 7 bags of 50kg cement. The calculation: 1 m3 wet x 1.33 dry factor = 1.33 m3 dry. Cement = 1.33/6 x 1440 = 319 kg = 6.4 bags, rounded to 7."}},{"@type":"Question","name":"What is the difference between mortar and concrete?","acceptedAnswer":{"@type":"Answer","text":"Mortar is cement plus sand plus water, used for bonding bricks and blocks. Concrete adds coarse aggregate (gravel/stone) for structural strength. Never substitute mortar for concrete in structural applications or vice versa."}},{"@type":"Question","name":"How much sand do I need for 1000 bricks?","acceptedAnswer":{"@type":"Answer","text":"For 1000 standard bricks with 1:5 mortar mix: mortar volume is approximately 0.30 m3 wet, 0.40 m3 dry. Sand = 0.40 x 5/6 = 0.33 m3 (approximately 530 kg). Cement = 0.40 x 1/6 x 1440 = 96 kg (2 bags of 50kg)."}},{"@type":"Question","name":"Can I use any cement for brickwork mortar?","acceptedAnswer":{"@type":"Answer","text":"Ordinary Portland Cement (OPC) is standard for brickwork mortar. Rapid-setting cement should be avoided as it gives less working time. Masonry cement or lime-cement mortars can be used for better workability. Always use cement within its expiry date."}},{"@type":"Question","name":"How long does mortar take to set?","acceptedAnswer":{"@type":"Answer","text":"OPC mortar begins initial setting in 30-60 minutes and achieves final set in 6-10 hours. Full strength develops over 28 days. Mortar should be used within 2 hours of mixing and never re-tempered once stiffening begins."}}]}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
-  <link rel="stylesheet" href="../../assets/css/style.css">
-  <link rel="stylesheet" href="mortar-calculator.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mortar Calculator — Cement &amp; Sand for Brickwork &amp; Blockwork | BuildCalcTools</title>
+<meta content="Free mortar calculator for brickwork, blockwork and stone walls. Calculate cement bags and sand volume for any mix ratio and wall area. Metric and imperial." name="description"/>
+<meta content="mortar calculator, cement sand mortar calculator, how much mortar for brickwork, mortar mix calculator, cement bags brickwork, mortar volume calculator Pakistan" name="keywords"/>
+<link href="https://buildcalctools.site/tools/mortar-calculator/" rel="canonical"/>
+<link href="../../assets/img/fav.png" rel="icon" type="image/png"/>
+<meta content="Free Mortar Calculator — Cement &amp; Sand for Any Wall | BuildCalcTools" property="og:title"/>
+<meta content="Calculate mortar volume, cement bags and sand for brickwork, blockwork and stone walls using any mix ratio." property="og:description"/>
+<meta content="https://buildcalctools.site/tools/mortar-calculator/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/></noscript>
+<link href="../../assets/css/style.css" rel="stylesheet"/>
+<link href="mortar-calculator.css" rel="stylesheet"/>
 </head>
 <body>
-  <div id="navbar"></div>
-
-  <section class="page-hero">
-    <div class="hero-orb-1"></div><div class="hero-orb-2"></div>
-    <div class="container">
-      <div class="breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="../">Calculators</a><span>/</span><span class="breadcrumb-current">Mortar Calculator</span></div>
-      <div class="page-hero-badge">&#129514; Mortar</div>
-      <h1>Mortar Volume<br><span class="grad-text">Calculator</span></h1>
-      <p>Calculate the exact volume of mortar &#8212; and the cement bags and sand needed &#8212; for any brickwork, blockwork, or stone wall. Choose your mix ratio, wall area, and joint thickness to get instant results.</p>
-      <div class="trust-chips">
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Any Mix Ratio</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Cement Bags &amp; Sand</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Bricks &amp; Blocks</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Metric &amp; Imperial</span>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-leaderboard" data-ad-slot="mortar-top-leaderboard" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <div class="card">
-        <div class="card-header"><h2 class="card-title">&#129514; Calculator</h2></div>
-        <div class="card-body">
-
-          <label class="input-label">Unit System</label>
-          <div class="unit-toggle">
-            <button class="unit-toggle-btn active" data-unit="metric">Metric</button>
-            <button class="unit-toggle-btn" data-unit="imperial">Imperial</button>
-          </div>
-
-          <label class="input-label">Wall Type</label>
-          <div class="seg-control" data-group="walltype">
-            <button class="seg-btn active" data-value="single-brick">Single Brick (4.5")</button>
-            <button class="seg-btn" data-value="double-brick">Double Brick (9")</button>
-            <button class="seg-btn" data-value="single-block">Single Block</button>
-            <button class="seg-btn" data-value="double-block">Double Block</button>
-          </div>
-
-          <label class="input-label">Wall Area Input</label>
-          <div class="mode-toggle">
-            <button class="mode-toggle-btn active" data-mode="area">Enter Area</button>
-            <button class="mode-toggle-btn" data-mode="lxh">Enter L &#215; H</button>
-          </div>
-
-          <div class="input-panel active" data-panel="area">
-            <div class="input-group"><label class="input-label" for="wallArea">Wall Area (m&#178; or ft&#178;)</label><input class="input-field" type="number" id="wallArea" value="15" min="0.1" step="0.1"></div>
-          </div>
-          <div class="input-panel" data-panel="lxh">
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="wallLength">Wall Length</label><input class="input-field" type="number" id="wallLength" value="5" min="0.1" step="0.1"></div>
-              <div class="input-group"><label class="input-label" for="wallHeight">Wall Height</label><input class="input-field" type="number" id="wallHeight" value="3" min="0.1" step="0.1"></div>
-            </div>
-          </div>
-
-          <div class="input-group">
-            <label class="input-label" for="mixRatio">Mortar Mix Ratio</label>
-            <select class="input-field" id="mixRatio">
-              <option value="1:2">1:2 &#8212; Rich structural mix</option>
-              <option value="1:3">1:3 &#8212; Strong exposed walls</option>
-              <option value="1:4">1:4 &#8212; Load-bearing brickwork</option>
-              <option value="1:5" selected>1:5 &#8212; General brickwork</option>
-              <option value="1:6">1:6 &#8212; Light partitions</option>
-              <option value="custom">Custom ratio</option>
-            </select>
-          </div>
-          <div class="input-panel" id="customMixPanel" data-panel="custom-mix">
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="customCement">Cement Parts</label><input class="input-field" type="number" id="customCement" value="1" min="0.1" step="0.1"></div>
-              <div class="input-group"><label class="input-label" for="customSand">Sand Parts</label><input class="input-field" type="number" id="customSand" value="5" min="0.1" step="0.1"></div>
-            </div>
-          </div>
-
-          <label class="input-label">Cement Bag Size</label>
-          <div class="seg-control" data-group="bag">
-            <button class="seg-btn" data-value="25">25 kg</button>
-            <button class="seg-btn" data-value="40">40 kg</button>
-            <button class="seg-btn active" data-value="50">50 kg &#9733;</button>
-          </div>
-
-          <div class="wastage-section">
-            <label class="input-label">Wastage Allowance</label>
-            <div class="seg-control" data-group="wastage">
-              <button class="seg-btn active" data-value="10">10% &#9733;</button>
-              <button class="seg-btn" data-value="15">15%</button>
-              <button class="seg-btn" data-value="20">20%</button>
-            </div>
-            <span class="input-hint">Mortar wastage is higher than bricks &#8212; 10&#8211;15% is standard.</span>
-          </div>
-
-          <div class="calc-actions"><button class="btn btn-primary btn-lg" id="calcBtn">Calculate Mortar &amp; Materials &#8594;</button></div>
-        </div>
-      </div>
-
-      <div class="results-box">
-        <div class="results-grid">
-          <div class="result-card primary"><div class="result-card-label">MORTAR VOLUME</div><div class="result-card-value"><span id="resMortarVol">0</span> <small>m&#179;</small></div><div class="result-card-unit">wet mortar required</div></div>
-          <div class="result-card"><div class="result-card-label">DRY VOLUME</div><div class="result-card-value"><span id="resDryVol">0</span> <small>m&#179;</small></div><div class="result-card-unit">&#215;1.33 bulking factor</div></div>
-          <div class="result-card"><div class="result-card-label">CEMENT REQUIRED</div><div class="result-card-value"><span id="resCementKg">0</span> <small>kg</small></div><div class="result-card-unit" id="resCementBags">0 bags</div></div>
-          <div class="result-card"><div class="result-card-label">SAND VOLUME</div><div class="result-card-value"><span id="resSandVol">0</span> <small>m&#179;</small></div><div class="result-card-unit" id="resSandKg">0 kg approx.</div></div>
-        </div>
-        <div class="results-note">Mortar volume estimated at 30% of wall volume for brickwork (25% for blockwork) with standard 10&#8211;15mm joints. Dry volume multiplied by 1.33 for material bulking. Quantities are estimates &#8212; site conditions vary.</div>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-rectangle" data-ad-slot="mortar-mid-rectangle" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">How to Use This Calculator</h2>
-      <div class="how-to-steps">
-        <div class="how-to-step anim-up"><div class="how-to-step-num">01</div><div class="how-to-step-title">Select Wall Type</div><div class="how-to-step-desc">Choose brickwork or blockwork and enter your wall area or dimensions.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">02</div><div class="how-to-step-title">Choose Mix Ratio</div><div class="how-to-step-desc">Select 1:5 for general brickwork or a stronger mix for structural walls.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">03</div><div class="how-to-step-title">Set Wastage</div><div class="how-to-step-desc">Set your wastage allowance and cement bag size preference.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">04</div><div class="how-to-step-title">Get Results</div><div class="how-to-step-desc">Read your mortar volume, cement bags and sand quantity instantly.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="article-content">
-        <h2>How to Calculate Mortar for a Brick Wall</h2>
-        <p>Mortar constitutes approximately 30% of the total volume of a brick wall with 10mm joints. The formula is: mortar volume = wall area &#215; wall thickness &#215; 0.30. For a 5m &#215; 3m single brick wall (114mm thick): wall volume = 15 &#215; 0.114 = 1.71 m&#179;. Mortar (wet) = 1.71 &#215; 0.30 = 0.513 m&#179;. Dry volume = 0.513 &#215; 1.33 = 0.682 m&#179;. Using 1:5 mix: cement = 0.682/6 = 0.114 m&#179; = 164 kg = 4 bags of 50kg. Sand = 0.682 &#215; 5/6 = 0.568 m&#179;.</p>
-
-        <h2>Mortar Mix Ratios &#8212; Which to Choose?</h2>
-        <table>
-          <thead><tr><th>Ratio</th><th>Strength</th><th>Use Case</th></tr></thead>
-          <tbody>
-            <tr><td>1:2</td><td>Very high</td><td>Structural, below DPC</td></tr>
-            <tr><td>1:3</td><td>High</td><td>Exposed external walls</td></tr>
-            <tr><td>1:4</td><td>Medium</td><td>Load-bearing brickwork</td></tr>
-            <tr><td>1:5</td><td>Standard</td><td>General brickwork (most common)</td></tr>
-            <tr><td>1:6</td><td>Weak</td><td>Internal partitions only</td></tr>
-          </tbody>
-        </table>
-
-        <h2>Mortar vs Concrete &#8212; What Is the Difference?</h2>
-        <p>Mortar is cement + sand + water (no coarse aggregate). It is used for bonding, bedding, and pointing. Concrete adds coarse aggregate (gravel or crushed stone) for structural strength. Never substitute concrete for mortar or vice versa &#8212; they serve fundamentally different purposes.</p>
-
-        <h2>Brickwork vs Blockwork &#8212; Mortar Differences</h2>
-        <p>Brick walls typically use 10mm joints while block walls use 15mm joints. Despite larger joints, block walls use less mortar per m&#178; because there are fewer joints (larger units). The mortar fraction for blockwork is approximately 25% vs 30% for brickwork.</p>
-
-        <h2>How Much Sand for 1000 Bricks?</h2>
-        <p>Standard Pakistani Awwal brick: 9&#215;4.5&#215;3 inches. 1000 bricks build approximately one cubic metre of single-skin wall. Mortar &#8776; 0.30 m&#179; wet, 0.40 m&#179; dry. With 1:5 mix: sand = 0.40 &#215; 5/6 = 0.33 m&#179; (&#8776;530 kg). Cement = 0.40 &#215; 1/6 &#215; 1440 = 96 kg (2 bags of 50kg).</p>
-
-        <h2>Tips for Mixing Mortar On Site</h2>
-        <p>Always dry-mix cement and sand before adding water. Add water gradually until you reach a workable consistency &#8212; the mortar should hold its shape on a trowel without slumping. Use within 2 hours of mixing. Never re-temper stiffened mortar. In hot weather, dampen bricks before laying to prevent them absorbing moisture from the mortar.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <div class="faq-item"><button class="faq-question">How do I calculate how much mortar I need?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Mortar volume is approximately 30% of total wall volume for brickwork and 25% for blockwork. Calculate wall volume (area &#215; thickness), multiply by the mortar fraction, then add 10&#8211;15% wastage. Use the dry volume factor of 1.33 to find actual cement and sand quantities.</div></div>
-        <div class="faq-item"><button class="faq-question">How much mortar do I need per brick?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">For standard Pakistani bricks with 10mm joints, approximately 0.3 m&#179; of mortar is needed per 1000 bricks, which works out to roughly 0.0003 m&#179; per individual brick.</div></div>
-        <div class="faq-item"><button class="faq-question">What is the best mortar mix ratio for brickwork?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">For general brickwork above damp-proof course, 1:5 (cement:sand) is standard. For structural walls and below DPC, use 1:4 or 1:3. For internal non-load-bearing partitions, 1:6 is acceptable.</div></div>
-        <div class="faq-item"><button class="faq-question">How many bags of cement per cubic metre of mortar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">For 1:5 mix: 1 m&#179; wet &#215; 1.33 = 1.33 m&#179; dry. Cement = 1.33/6 &#215; 1440 = 319 kg &#8776; 7 bags of 50kg. Richer mixes like 1:3 need more cement, leaner mixes like 1:6 need less.</div></div>
-        <div class="faq-item"><button class="faq-question">What is the difference between mortar and concrete?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Mortar is cement + sand + water, used for bonding bricks and blocks. Concrete adds coarse aggregate for structural strength. They serve different purposes and should never be substituted for each other.</div></div>
-        <div class="faq-item"><button class="faq-question">How much sand do I need for 1000 bricks?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">With 1:5 mortar mix, 1000 standard bricks require approximately 0.33 m&#179; of sand (about 530 kg) and 96 kg of cement (2 bags of 50kg). This assumes standard 10mm joints.</div></div>
-        <div class="faq-item"><button class="faq-question">Can I use any cement for brickwork mortar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Ordinary Portland Cement (OPC) is standard. Avoid rapid-setting cement as it gives insufficient working time. Masonry cement or lime-cement blends improve workability. Always use cement within its expiry date and store in a dry location.</div></div>
-        <div class="faq-item"><button class="faq-question">How long does mortar take to set?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">OPC mortar begins initial setting in 30&#8211;60 minutes and final set in 6&#8211;10 hours. Full strength develops over 28 days of curing. Mortar should be used within 2 hours of mixing and never re-tempered once stiffening begins.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-leaderboard" data-ad-slot="mortar-bottom-leaderboard" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Related Tools</h2>
-      <div class="related-tools-grid">
-        <a href="../brick-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#129521;</div><div class="tool-card-name">Brick Calculator</div><div class="tool-card-desc">Estimate bricks, mortar and cement for any wall area.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-        <a href="../block-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#9723;&#65039;</div><div class="tool-card-name">Concrete Block Calculator</div><div class="tool-card-desc">Calculate blocks, mortar and cement for block walls.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-        <a href="../concrete-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#127959;&#65039;</div><div class="tool-card-name">Concrete Volume Calculator</div><div class="tool-card-desc">Calculate concrete for slabs, columns, footings and stairs.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-      </div>
-    </div>
-  </section>
-
-  <div id="footer"></div>
-  <script src="../../assets/js/main.js" defer></script>
-  <script src="mortar-calculator.js" defer></script>
+<div id="navbar"><nav aria-label="Main navigation" class="container"><a href="/">Home</a> · <a href="/tools/">Calculators</a> · <a href="/blog/">Guides</a> · <a href="/about/">About</a></nav></div>
+<section class="page-hero">
+<div class="hero-orb-1"></div><div class="hero-orb-2"></div>
+<div class="container">
+<div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Calculators</a><span>/</span><span class="breadcrumb-current">Mortar Calculator</span></div>
+<div class="page-hero-badge">🧪 Mortar</div>
+<h1>Mortar Volume<br/><span class="grad-text">Calculator</span></h1>
+<p>Calculate the exact volume of mortar — and the cement bags and sand needed — for any brickwork, blockwork, or stone wall. Choose your mix ratio, wall area, and joint thickness to get instant results.</p>
+<div class="trust-chips">
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Any Mix Ratio</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Cement Bags &amp; Sand</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Bricks &amp; Blocks</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Metric &amp; Imperial</span>
+</div>
+</div>
+</section>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-leaderboard" data-ad-slot="mortar-top-leaderboard" role="presentation"></div></div>
+<section class="section">
+<div class="container">
+<div class="card">
+<div class="card-header"><h2 class="card-title">🧪 Calculator</h2></div>
+<div class="card-body">
+<label class="input-label">Unit System</label>
+<div class="unit-toggle">
+<button class="unit-toggle-btn active" data-unit="metric">Metric</button>
+<button class="unit-toggle-btn" data-unit="imperial">Imperial</button>
+</div>
+<label class="input-label">Wall Type</label>
+<div class="seg-control" data-group="walltype">
+<button class="seg-btn active" data-value="single-brick">Single Brick (4.5")</button>
+<button class="seg-btn" data-value="double-brick">Double Brick (9")</button>
+<button class="seg-btn" data-value="single-block">Single Block</button>
+<button class="seg-btn" data-value="double-block">Double Block</button>
+</div>
+<label class="input-label">Wall Area Input</label>
+<div class="mode-toggle">
+<button class="mode-toggle-btn active" data-mode="area">Enter Area</button>
+<button class="mode-toggle-btn" data-mode="lxh">Enter L × H</button>
+</div>
+<div class="input-panel active" data-panel="area">
+<div class="input-group"><label class="input-label" for="wallArea">Wall Area (m² or ft²)</label><input class="input-field" id="wallArea" min="0.1" step="0.1" type="number" value="15"/></div>
+</div>
+<div class="input-panel" data-panel="lxh">
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="wallLength">Wall Length</label><input class="input-field" id="wallLength" min="0.1" step="0.1" type="number" value="5"/></div>
+<div class="input-group"><label class="input-label" for="wallHeight">Wall Height</label><input class="input-field" id="wallHeight" min="0.1" step="0.1" type="number" value="3"/></div>
+</div>
+</div>
+<div class="input-group">
+<label class="input-label" for="mixRatio">Mortar Mix Ratio</label>
+<select class="input-field" id="mixRatio">
+<option value="1:2">1:2 — Rich structural mix</option>
+<option value="1:3">1:3 — Strong exposed walls</option>
+<option value="1:4">1:4 — Load-bearing brickwork</option>
+<option selected="" value="1:5">1:5 — General brickwork</option>
+<option value="1:6">1:6 — Light partitions</option>
+<option value="custom">Custom ratio</option>
+</select>
+</div>
+<div class="input-panel" data-panel="custom-mix" id="customMixPanel">
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="customCement">Cement Parts</label><input class="input-field" id="customCement" min="0.1" step="0.1" type="number" value="1"/></div>
+<div class="input-group"><label class="input-label" for="customSand">Sand Parts</label><input class="input-field" id="customSand" min="0.1" step="0.1" type="number" value="5"/></div>
+</div>
+</div>
+<label class="input-label">Cement Bag Size</label>
+<div class="seg-control" data-group="bag">
+<button class="seg-btn" data-value="25">25 kg</button>
+<button class="seg-btn" data-value="40">40 kg</button>
+<button class="seg-btn active" data-value="50">50 kg ★</button>
+</div>
+<div class="wastage-section">
+<label class="input-label">Wastage Allowance</label>
+<div class="seg-control" data-group="wastage">
+<button class="seg-btn active" data-value="10">10% ★</button>
+<button class="seg-btn" data-value="15">15%</button>
+<button class="seg-btn" data-value="20">20%</button>
+</div>
+<span class="input-hint">Mortar wastage is higher than bricks — 10–15% is standard.</span>
+</div>
+<div class="calc-actions"><button class="btn btn-primary btn-lg" id="calcBtn">Calculate Mortar &amp; Materials →</button></div>
+</div>
+</div>
+<div class="results-box">
+<div class="results-grid">
+<div class="result-card primary"><div class="result-card-label">MORTAR VOLUME</div><div class="result-card-value"><span id="resMortarVol">0</span> <small>m³</small></div><div class="result-card-unit">wet mortar required</div></div>
+<div class="result-card"><div class="result-card-label">DRY VOLUME</div><div class="result-card-value"><span id="resDryVol">0</span> <small>m³</small></div><div class="result-card-unit">×1.33 bulking factor</div></div>
+<div class="result-card"><div class="result-card-label">CEMENT REQUIRED</div><div class="result-card-value"><span id="resCementKg">0</span> <small>kg</small></div><div class="result-card-unit" id="resCementBags">0 bags</div></div>
+<div class="result-card"><div class="result-card-label">SAND VOLUME</div><div class="result-card-value"><span id="resSandVol">0</span> <small>m³</small></div><div class="result-card-unit" id="resSandKg">0 kg approx.</div></div>
+</div>
+<div class="results-note">Mortar volume estimated at 30% of wall volume for brickwork (25% for blockwork) with standard 10–15mm joints. Dry volume multiplied by 1.33 for material bulking. Quantities are estimates — site conditions vary.</div>
+</div>
+</div>
+</section><section class="section"><div class="container prose"><p>Use this calculator to estimate how much mortar, cement and sand you will need for both brick and concrete block masonry.</p><p>Input wall details and select the type of masonry. Then select (or enter) a cement:sand mix ratio.</p><p>The calculator then provides estimates for wet mortar volume; dry material volume; number of bags of cement (based on a selected bag weight); and sand volume.</p><p>These are indicative only – for initial assessment and costings purposes.</p><p>Actual mortar usage will vary according to the type(s) of masonry units used, mortar joint size(s), and methods of laying masonry.</p><p>What is masonry mortar?</p><p>Masonry mortar is a putty-like material which is used to fill gaps between masonry units – and to help fix them together.</p><p>Basic mortar mixes typically consist of cement, sand and water.</p><p>Other mortars may also incorporate lime and/or other special additives to tailor properties for specific applications.</p><p>Unlike normal concrete, masonry mortars usually do not include large aggregates.</p><p>Whilst this calculator estimates materials needed for simple masonry mortars made from cement and sand, it does not establish a validated mortar mix. Nor does it assess what strength mortar is suitable for any particular project.</p><h2>Using the mortar calculator</h2><p>Specify whether you are assessing mortar needs for brick or concrete block masonry.</p><p>Then input wall length, height and depth.</p><p>Take account of any door and window (and other) apertures.</p><p>Select (or enter) the cement:sand mix ratio to be used for your project.</p><p>Decide on (or enter) an extra allowance for mortar wastage.</p><p>Specify the weight of cement bags to be used.</p><p>Click on ‘Calculate’ to obtain estimates for wet mortar volume and constituent materials.</p><p>Note – where possible, use more accurate information regarding mortar usage (for example, from a supplier or from on-site measurements) rather than solely relying on the calculator’s default assumptions.</p><h2>Mortar mix ratios</h2><p>Mix ratios define the relative proportions of materials making up a mortar.</p><p>For instance, a 1:4 (by volume) mix comprises 1 part cement and 4 parts sand – making a total of 5 parts.</p><p>Other common cement/sand mix ratios are:</p><p>1:3 – 1 part cement and 3 parts sand.</p><p>1:4 – 1 part cement and 4 parts sand.</p><p>1:5 – 1 part cement and 5 parts sand.</p><p>1:6 – 1 part cement and 6 parts sand.</p><p>Again, these are just examples of mix ratios used to assess materials requirements.</p><p>They should not be taken as advice on what mix ratios to use for any specific situation – either structural or environmental.</p><p>Appropriate mortar mixes will vary according to type(s) of masonry units, environmental exposure and project requirements – alongside reference to any relevant project specification.</p><h2>Calculating wet mortar volume</h2><p>Firstly, assess the gross volume of masonry to be constructed.</p><p>Wall volume = Net wall area × Wall depth</p><p>For initial assessments, the calculator assumes that:</p><p>For brick masonry – 30% of gross masonry volume is mortar.</p><p>For concrete block masonry – 25% of gross masonry volume is mortar.</p><p>Estimated wet mortar volume = Wall volume × Assumed mortar proportion.</p><p>Note – these are just assumed proportions. They are not necessarily representative of typical mortar usage.</p><p>Actual mortar usage can vary widely – according to unit size, mortar joint size(s), methods of laying masonry and whether or not there are voids in the masonry. Particularly for hollow concrete blocks, using a fixed proportion of gross wall volume to assess mortar usage may lead to overestimation.</p><h2>Wet mortar volume and dry material volume</h2><p>The volume of dry materials (sand and cement) is not the same as the volume of mixed mortar.</p><p>Whilst dry sand and cement exist in a porous state, during mixing some of the pores are filled by the cement paste.</p><p>For initial calculations, the calculator assumes that dry material volume equals 1.33 times wet mortar volume.</p><p>Estimated dry material volume = Wet mortar volume × 1.33</p><p>For example, if 0.5m³ of wet mortar is required:</p><p>Estimated dry material volume = 0.5 × 1.33 = 0.665m³</p><p>Note – the multiplier of 1.33 is also just an assumed value for initial calculations. Actual results will vary according to sand type, dampness and how well materials are packed and mixed.</p><h2>Example – mortar for brick wall</h2><p>Consider a 5m long, 3m high and 0.23m deep brick wall. Assume there are no apertures in this wall. Also assume that a nominal 1:4 cement:sand mix ratio will be used.</p><p>Step 1 – Calculate wall volume</p><p>5 × 3 × 0.23 = 3.45m³</p><p>Step 2 – Estimate wet mortar volume (assuming 30% of gross masonry volume is mortar for brick masonry):</p><p>× 0.30 = 1.035m³</p><p>Step 3 – Add in an extra 5% allowance:</p><p>× 1.05 = 1.08675m³</p><p>Step 4 – Convert to estimated dry material volume:</p><p>× 1.33 = 1.4453775m³</p><p>Step 5 – Add up total number of parts in mix ratio:</p><p>1 + 4 = 5</p><p>Step 6 – Calculate volume of cement:</p><p>× (1/5) ≈ 0.2891m³</p><p>Step 7 – Calculate volume of sand:</p><p>× (4/5) ≈ 1.1563m³</p><p>Step 8 – Convert cement volume to weight.</p><p>Assuming a cement bulk density of 1,440kg/m³:</p><p>× 1,440 ≈ 416.27kg</p><p>Step 9 – Calculate number of 50kg cement bags required:</p><p>÷ 50 ≈ 8.33</p><p>Always round up to next whole number to obtain number of bags to buy – so 9 bags in this case.</p><p>Step 10 – Calculate sand weight.</p><p>Assuming a sand bulk density of 1,600kg/m³:</p><p>× 1,600 ≈ 1,850.08kg</p><p>Approximately 416.27kg of cement and 1,850.08kg of sand would therefore be required.</p><p>If only 50kg bags of cement are available for purchase, 9 whole bags would be bought.</p><p>Note – Do not automatically use all of the purchased materials. Instead maintain correct proportions when batching materials for mixing.</p><h2>Example – mortar for concrete block wall</h2><p>Consider a concrete block wall of length 4m, height 2.5m and depth 0.19m. Again, assume there are no apertures in this wall. And also assume no extra allowance for waste.</p><p>Wall volume = 4 × 2.5 × 0.19 = 1.90m³</p><p>Using the calculator’s assumed proportion of 25% mortar for concrete block masonry:</p><p>Wet mortar volume = 1.90 × 0.25 = 0.475m³</p><p>Estimated dry material volume = 0.475 × 1.33 = 0.63175m³</p><p>Using a (hypothetical) 1:5 mix ratio:</p><p>Volume of cement = 0.63175 ÷ 6 ≈ 0.10529m³</p><p>Volume of sand = 0.63175 × (5/6) ≈ 0.52646m³</p><p>Using the assumed bulk densities for cement and sand:</p><p>Weight of cement ≈ 151.62kg</p><p>Weight of sand ≈ 842.33kg</p><p>Approximately 4 whole 50kg bags of cement would be purchased.</p><p>As noted above, this example shows how the calculator uses assumed proportions to estimate mortar requirements. For hollow blocks and/or masonry with thin mortar joints, actual mortar usage may differ significantly from these assumed proportions.</p><h2>Bulk densities</h2><p>To convert estimated volumes of dry materials to weights, the calculator uses assumed bulk densities for materials.</p><p>Cement – 1,440kg/m³</p><p>Sand – 1,600kg/m³</p><p>Again, these take into account the porous nature of dry sand and cement.</p><p>Actual bulk densities will depend on the type of material, and on its dampness – along with how well materials are packed.</p><p>As noted above, sand can also alter in volume according to its dampness – a process commonly known as sand bulking.</p><p>For more precise assessments for purchasing and mixing purposes, check with your supplier for details of material bulk densities – or measure them at your project.</p><h2>Effect of mortar joint thickness</h2><p>Both horizontal (bed) and vertical mortar joints between masonry units affect mortar usage.</p><p>Generally, thicker mortar joints will increase the volume of mortar needed for a given masonry layout.</p><p>Smaller masonry units often produce more joints than larger units for a given wall area.</p><p>As noted above though, actual mortar usage depends on both the design of, and method used to lay, masonry.</p><p>Some masonry types utilise specialised mortars (or bonding agents) for very thin joints. Such mortars may have very different mortar usage rates compared to standard cement/sand based mortars.</p><p>Always follow manufacturer guidelines for recommended coverage and yields when using such specialist products.</p><p>How much water is needed?</p><p>Water needs depend on mortar type, sand dampness and desired workability (amongst other factors).</p><p>Unlike the mix ratio of dry mortar materials, water needs cannot easily be assessed simply from wall dimensions.</p><p>Too much water can negatively affect mortar performance. Insufficient water can make mortar hard to work with.</p><p>Water needs should be assessed based on the nominated mortar mix, alongside manufacturer guidance – and appropriate checks carried out at a project site.</p><p>As noted above, this calculator does not specify how much water should be used – only how much cement and sand is required.</p><h2>Estimating costs</h2><p>Having established how much cement and sand is required (using the calculator), approximate costs for these items can then be worked out (based on supplier information).</p><p>For example, if you need to buy 9 x 50kg bags of cement and around 1.85 tonnes of sand:</p><p>Assume that:</p><p>Cost of 1 x 50kg bag of cement = PKR 1,400.</p><p>Cost of 1 tonne of sand = PKR 3,000.</p><p>Estimated cost of cement = 9 × 1,400 = PKR 12,600.</p><p>Estimated cost of sand = 1.85 × 3,000 = PKR 5,550.</p><p>Estimated total cost = 12,600 + 5,550 = PKR 18,150.</p><p>Note – These are just sample figures and are not necessarily indicative of current prices.</p><p>Also note that suppliers may sell sand by volume (rather than by weight). Always check what is offered by a supplier prior to working out costs.</p><p>Separately consider costs for transporting materials to site, labour and for water (amongst other things).</p><h2>Common errors</h2><h2>Mixing up mortar and concrete</h2><p>Whilst basic masonry mortars typically comprise cement, sand and water, normal concrete also incorporates larger aggregates.</p><h2>Using wet mortar volume to represent dry materials volume</h2><p>As explained above, estimated dry material volume is not the same as wet mortar volume.</p><h2>Confusing volume and weight ratios</h2><p>As noted above, cement and sand have differing bulk densities. So volume ratios are not strictly equivalent to weight ratios.</p><h2>Neglecting to allow for apertures</h2><p>Doors and windows (and other apertures) cause a reduction in gross masonry volume – and thus influence estimated mortar requirements.</p><h2>Taking assumed mortar proportions as definitive</h2><p>As noted above, actual mortar usage varies according to both masonry design and laying practice.</p><h2>Doubling up on wastage allowance</h2><p>If an extra allowance for wastage has already been incorporated into mortar volume estimates – do not then additionally apply another wastage allowance (without good reason).</p><h2>Using all purchased cement</h2><p>As explained above, it is helpful to round up the number of cement bags to ensure sufficient material is purchased. However, do not use all of the purchased cement – maintaining correct proportions is important when batching mortar.</p><h2>Frequently asked questions</h2><p>What does a 1:4 mortar mix consist of?</p><p>A 1:4 mix contains 1 part cement and 4 parts sand (by volume).</p><p>How much cement do I need for 1m³ of wet mortar?</p><p>For a 1:4 mix ratio, using the assumed 1.33 multiplier for converting wet mortar volume to dry material volume, and assuming a cement bulk density of 1,440kg/m³:</p><p>Cement weight = 1.33 × (1/5) × 1,440 = 383.04kg</p><p>So approx 7.66 (or 8 whole) 50kg bags of cement would be required.</p><h2>(Note – results will depend upon the assumptions used.)</h2><p>Why is the multiplier for converting wet mortar volume to dry material volume 1.33?</p><p>This is just one assumed value used by the calculator to estimate dry material volume from wet mortar volume.</p><p>Can I use this calculator to assess plaster requirements?</p><p>No – this calculator is for assessing masonry mortar requirements only. Separate assessments should be made for plaster requirements – using surface area, plaster thickness and nominated plaster mix ratio.</p><p>Does masonry made from hollow blocks use less mortar?</p><p>Depending on block size and masonry bedding practice, hollow block masonry may use less mortar than other masonry types. More accurate mortar usage information can often be obtained from block manufacturers.</p><p>Can I specify my own mortar mix?</p><p>Yes – you can enter your own mix ratio (and use this to initially assess material requirements).</p><p>Does the calculator assess mortar strength?</p><p>No – mortar strength is affected by a range of factors including mix composition, materials used and conditions under which mortar is prepared and allowed to set.</p><p>Should I always add an extra allowance for wastage?</p><p>Appropriate allowances will vary according to how materials are handled, mixed and applied – as well as actual site conditions.</p><h2>Other calculators</h2><p>Brick Calculator – for assessing numbers of bricks required for brick masonry walls.</p><p>Concrete Block Calculator – for assessing numbers of concrete blocks required.</p><p>Concrete Mix Ratio Calculator – for assessing concrete materials requirements (rather than masonry mortar requirements).</p><p><a href="/tools/">All calculators</a> · <a href="/blog/">Construction guides</a></p></div></section>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-rectangle" data-ad-slot="mortar-mid-rectangle" role="presentation"></div></div>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-leaderboard" data-ad-slot="mortar-bottom-leaderboard" role="presentation"></div></div>
+<div id="footer"><footer class="container"><a href="/privacy-policy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a></footer></div>
+<script defer="" src="../../assets/js/main.js"></script>
+<script defer="" src="mortar-calculator.js"></script>
 </body>
 </html>

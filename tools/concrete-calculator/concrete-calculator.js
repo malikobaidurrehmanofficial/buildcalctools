@@ -233,7 +233,7 @@
 
     // Apply wastage
     const wastageSelect = document.getElementById('wastage');
-    const wastagePercent = parseFloat(wastageSelect.value) || 10;
+    const wastagePercent = parseFloat(wastageSelect.value);
     const wastageMultiplier = 1 + (wastagePercent / 100);
     volumeM3 *= wastageMultiplier;
 
@@ -316,7 +316,7 @@
       'Volume (ft³): ' + ft3,
       'Volume (litres): ' + litres,
       'Weight: ' + kg + ' kg (' + tonnes + ' tonnes)',
-      'Bags needed: ' + b20 + ' × 20 kg | ' + b25 + ' × 25 kg | ' + b40 + ' × 40 kg',
+      'Premix bags: use manufacturer-stated yield.',
       '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
       'Calculated at buildcalctools.site'
     ].join('\n');

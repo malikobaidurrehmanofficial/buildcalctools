@@ -1,260 +1,159 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rebar Calculator &#8212; Steel Bar Quantity, Weight &amp; Spacing | BuildCalcTools</title>
-  <meta name="description" content="Free rebar calculator for slabs, beams and columns. Calculate steel bar quantity, total weight and spacing. Supports all bar diameters. Metric and imperial.">
-  <meta name="keywords" content="rebar calculator, steel bar calculator, rebar quantity estimator, how much rebar do I need, rebar weight calculator, rebar spacing calculator, deformed bar calculator Pakistan">
-  <link rel="canonical" href="https://buildcalctools.site/tools/rebar-calculator/">
-  <link rel="icon" href="../../assets/img/fav.png" type="image/png">
-  <meta property="og:title" content="Free Rebar Calculator &#8212; Quantity, Weight &amp; Spacing | BuildCalcTools">
-  <meta property="og:description" content="Calculate rebar quantity, total weight and bar spacing for concrete slabs, beams, columns and footings.">
-  <meta property="og:url" content="https://buildcalctools.site/tools/rebar-calculator/">
-  <meta property="og:type" content="website">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Rebar / Steel Bar Estimator","url":"https://buildcalctools.site/tools/rebar-calculator/","description":"Calculate rebar quantity, total weight and bar spacing for concrete slabs, beams, columns and footings.","applicationCategory":"UtilityApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate how much rebar I need?","acceptedAnswer":{"@type":"Answer","text":"Divide the slab width by bar spacing to get bars in one direction, repeat for the other direction, then multiply total bars by bar length plus lap length. For beams, multiply the number of main bars by element length and add stirrup steel separately."}},{"@type":"Question","name":"What is the standard rebar spacing for a concrete slab?","acceptedAnswer":{"@type":"Answer","text":"Standard rebar spacing for residential slabs is 150mm to 200mm centre-to-centre in both directions. Heavily loaded slabs may use 100mm spacing. The spacing is specified by the structural engineer based on load calculations."}},{"@type":"Question","name":"How heavy is 1 metre of 12mm rebar?","acceptedAnswer":{"@type":"Answer","text":"One metre of 12mm deformed steel bar weighs 0.888 kg. This is calculated using the formula: weight per metre = d squared / 162, where d is diameter in mm. So 12 x 12 / 162 = 0.888 kg/m."}},{"@type":"Question","name":"What rebar size should I use for a house slab in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"For standard residential house slabs in Pakistan, 10mm or 12mm Y-bars at 150mm spacing are most common. 12mm bars at 150mm c/c in both directions (double layer) is a typical specification for 125-150mm thick slabs."}},{"@type":"Question","name":"What is the minimum concrete cover for rebar?","acceptedAnswer":{"@type":"Answer","text":"Minimum cover depends on exposure: 25mm for internal floor slabs, 40mm for external slabs and walls, 50mm for foundations in ground contact, and 75mm for marine exposure. In Pakistan residential construction, 25-40mm is standard."}},{"@type":"Question","name":"How do I calculate rebar weight?","acceptedAnswer":{"@type":"Answer","text":"Rebar weight per metre = (diameter in mm)squared / 162 in kg/m. Multiply by total length of all bars. For example, 100 metres of 12mm bar = 100 x 0.888 = 88.8 kg. This formula is based on steel density of 7850 kg per cubic metre."}},{"@type":"Question","name":"What is the difference between Y (deformed) and R (round) bar?","acceptedAnswer":{"@type":"Answer","text":"Y bars (deformed/ribbed) have surface ridges that grip concrete better, providing superior bond strength. They are used for all structural reinforcement. R bars (round/plain) are smooth and used mainly for stirrups, links, and light mesh where bending is needed."}},{"@type":"Question","name":"How do I calculate lap length for rebar?","acceptedAnswer":{"@type":"Answer","text":"Standard lap length is 40 times the bar diameter. For 12mm bar: 40 x 12 = 480mm, rounded to 500mm. In seismic zones, 50 times diameter or more may be required. Laps should be staggered and not all occur at the same section."}}]}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
-  <link rel="stylesheet" href="../../assets/css/style.css">
-  <link rel="stylesheet" href="rebar-calculator.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rebar Calculator — Steel Bar Quantity, Weight &amp; Spacing | BuildCalcTools</title>
+<meta content="Free rebar calculator for slabs, beams and columns. Calculate steel bar quantity, total weight and spacing. Supports all bar diameters. Metric and imperial." name="description"/>
+<meta content="rebar calculator, steel bar calculator, rebar quantity estimator, how much rebar do I need, rebar weight calculator, rebar spacing calculator, deformed bar calculator Pakistan" name="keywords"/>
+<link href="https://buildcalctools.site/tools/rebar-calculator/" rel="canonical"/>
+<link href="../../assets/img/fav.png" rel="icon" type="image/png"/>
+<meta content="Free Rebar Calculator — Quantity, Weight &amp; Spacing | BuildCalcTools" property="og:title"/>
+<meta content="Calculate rebar quantity, total weight and bar spacing for concrete slabs, beams, columns and footings." property="og:description"/>
+<meta content="https://buildcalctools.site/tools/rebar-calculator/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/></noscript>
+<link href="../../assets/css/style.css" rel="stylesheet"/>
+<link href="rebar-calculator.css" rel="stylesheet"/>
 </head>
 <body>
-  <div id="navbar"></div>
-
-  <section class="page-hero">
-    <div class="hero-orb-1"></div><div class="hero-orb-2"></div>
-    <div class="container">
-      <div class="breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="../">Calculators</a><span>/</span><span class="breadcrumb-current">Rebar Estimator</span></div>
-      <div class="page-hero-badge">&#128297; Steel Reinforcement</div>
-      <h1>Rebar / Steel Bar<br><span class="grad-text">Estimator</span></h1>
-      <p>Calculate the exact quantity and total weight of steel reinforcement bars needed for any concrete element &#8212; slabs, beams, columns, and footings. Supports all standard bar diameters from 6mm to 40mm.</p>
-      <div class="trust-chips">
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> All Bar Diameters</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Weight &amp; Quantity</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Lap Length Included</span>
-        <span class="trust-chip"><span class="trust-chip-icon">&#10004;</span> Metric &amp; Imperial</span>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-leaderboard" data-ad-slot="rebar-top-leaderboard" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <div class="card">
-        <div class="card-header"><h2 class="card-title">&#128297; Calculator</h2></div>
-        <div class="card-body">
-
-          <label class="input-label">Unit System</label>
-          <div class="unit-toggle">
-            <button class="unit-toggle-btn active" data-unit="metric">Metric (m, mm)</button>
-            <button class="unit-toggle-btn" data-unit="imperial">Imperial (ft, in)</button>
-          </div>
-
-          <div class="shape-tabs">
-            <button class="shape-tab active" data-tab="slab"><span class="shape-tab-icon">&#9632;</span> Slab</button>
-            <button class="shape-tab" data-tab="beam"><span class="shape-tab-icon">&#9644;</span> Beam / Column</button>
-            <button class="shape-tab" data-tab="footing"><span class="shape-tab-icon">&#9635;</span> Footing</button>
-          </div>
-
-          <!-- SLAB -->
-          <div class="input-panel active" data-panel="slab">
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="slabLength">Slab Length</label><input class="input-field" type="number" id="slabLength" value="6" min="0.1" step="0.1"></div>
-              <div class="input-group"><label class="input-label" for="slabWidth">Slab Width</label><input class="input-field" type="number" id="slabWidth" value="4" min="0.1" step="0.1"></div>
-            </div>
-            <div class="input-row-2">
-              <div class="input-group">
-                <label class="input-label" for="slabBarDia">Bar Diameter (mm)</label>
-                <select class="input-field" id="slabBarDia">
-                  <option value="6">6mm</option><option value="8">8mm</option><option value="10">10mm</option>
-                  <option value="12" selected>12mm</option><option value="16">16mm</option><option value="20">20mm</option>
-                  <option value="25">25mm</option><option value="32">32mm</option><option value="40">40mm</option>
-                </select>
-              </div>
-              <div class="input-group"><label class="input-label" for="slabSpacing">Spacing (mm)</label><input class="input-field" type="number" id="slabSpacing" value="150" min="50" step="10"></div>
-            </div>
-            <label class="input-label">Layers</label>
-            <div class="seg-control" data-group="layers">
-              <button class="seg-btn" data-value="1">Single</button>
-              <button class="seg-btn active" data-value="2">Double &#9733;</button>
-            </div>
-            <div class="input-group" ><label class="input-label" for="slabLap">Lap Length (mm)</label><input class="input-field" type="number" id="slabLap" value="500" min="0" step="10"><span class="input-hint">Standard lap = 40&#215; bar diameter (e.g. 12mm &#8594; 480mm)</span></div>
-          </div>
-
-          <!-- BEAM -->
-          <div class="input-panel" data-panel="beam">
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="beamLength">Element Length</label><input class="input-field" type="number" id="beamLength" value="5" min="0.1" step="0.1"></div>
-              <div class="input-group"><label class="input-label" for="beamBars">Number of Main Bars</label><input class="input-field" type="number" id="beamBars" value="4" min="1" step="1"></div>
-            </div>
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="beamWidth">Section Width (m)</label><input class="input-field" type="number" id="beamWidth" value="0.3" min="0.1" step="0.05"></div>
-              <div class="input-group"><label class="input-label" for="beamHeight">Section Height (m)</label><input class="input-field" type="number" id="beamHeight" value="0.5" min="0.1" step="0.05"></div>
-            </div>
-            <div class="input-row-2">
-              <div class="input-group">
-                <label class="input-label" for="beamBarDia">Main Bar Diameter</label>
-                <select class="input-field" id="beamBarDia">
-                  <option value="10">10mm</option><option value="12">12mm</option>
-                  <option value="16" selected>16mm</option><option value="20">20mm</option><option value="25">25mm</option><option value="32">32mm</option>
-                </select>
-              </div>
-              <div class="input-group">
-                <label class="input-label" for="stirrupDia">Stirrup Diameter</label>
-                <select class="input-field" id="stirrupDia">
-                  <option value="6">6mm</option><option value="8">8mm</option><option value="10" selected>10mm</option>
-                </select>
-              </div>
-            </div>
-            <div class="input-group"><label class="input-label" for="stirrupSpacing">Stirrup Spacing (mm)</label><input class="input-field" type="number" id="stirrupSpacing" value="200" min="50" step="10"></div>
-          </div>
-
-          <!-- FOOTING -->
-          <div class="input-panel" data-panel="footing">
-            <div class="input-row-2">
-              <div class="input-group"><label class="input-label" for="footLength">Footing Length</label><input class="input-field" type="number" id="footLength" value="3" min="0.1" step="0.1"></div>
-              <div class="input-group"><label class="input-label" for="footWidth">Footing Width</label><input class="input-field" type="number" id="footWidth" value="3" min="0.1" step="0.1"></div>
-            </div>
-            <div class="input-row-2">
-              <div class="input-group">
-                <label class="input-label" for="footBarDia">Bar Diameter</label>
-                <select class="input-field" id="footBarDia">
-                  <option value="10">10mm</option><option value="12" selected>12mm</option><option value="16">16mm</option><option value="20">20mm</option>
-                </select>
-              </div>
-              <div class="input-group"><label class="input-label" for="footSpacing">Spacing (mm)</label><input class="input-field" type="number" id="footSpacing" value="200" min="50" step="10"></div>
-            </div>
-          </div>
-
-          <div class="wastage-section">
-            <label class="input-label">Wastage Allowance</label>
-            <div class="seg-control" data-group="wastage">
-              <button class="seg-btn active" data-value="5">5% &#9733;</button>
-              <button class="seg-btn" data-value="10">10%</button>
-              <button class="seg-btn" data-value="15">15%</button>
-            </div>
-          </div>
-
-          <button class="advanced-toggle" type="button"><span class="advanced-toggle-arrow">&#9656;</span> Optional: Steel Price Estimate</button>
-          <div class="advanced-body">
-            <div class="input-group"><label class="input-label" for="steelPrice">Price per kg (PKR)</label><input class="input-field" type="number" id="steelPrice" placeholder="e.g. 280" min="0"></div>
-          </div>
-
-          <div class="calc-actions"><button class="btn btn-primary btn-lg" id="calcBtn">Calculate Rebar &#8594;</button></div>
-        </div>
-      </div>
-
-      <div class="results-box" id="resultsBox">
-        <div class="results-grid">
-          <div class="result-card primary"><div class="result-card-label">TOTAL BARS REQUIRED</div><div class="result-card-value" id="resTotalBars">0</div><div class="result-card-unit">bars (rounded up)</div></div>
-          <div class="result-card"><div class="result-card-label">TOTAL LENGTH OF STEEL</div><div class="result-card-value"><span id="resTotalLength">0</span> <small>m</small></div><div class="result-card-unit">metres</div></div>
-          <div class="result-card"><div class="result-card-label">TOTAL WEIGHT</div><div class="result-card-value"><span id="resTotalWeightKg">0</span> <small>kg</small></div><div class="result-card-unit">kilograms</div></div>
-          <div class="result-card"><div class="result-card-label">TOTAL WEIGHT</div><div class="result-card-value"><span id="resTotalWeightT">0</span> <small>t</small></div><div class="result-card-unit">tonnes</div></div>
-          <div class="result-card" id="resSpacingCard"><div class="result-card-label">BAR SPACING</div><div class="result-card-value"><span id="resSpacing">0</span> <small>mm</small></div><div class="result-card-unit">centre to centre</div></div>
-          <div class="result-card hidden" id="resStirrupCard"><div class="result-card-label">STIRRUP COUNT</div><div class="result-card-value" id="resStirrupCount">0</div><div class="result-card-unit">stirrups</div></div>
-          <div class="result-card hidden" id="resStirrupLenCard"><div class="result-card-label">STIRRUP TOTAL LENGTH</div><div class="result-card-value"><span id="resStirrupLen">0</span> <small>m</small></div><div class="result-card-unit">metres</div></div>
-          <div class="result-card hidden" id="resCostCard"><div class="result-card-label">ESTIMATED COST</div><div class="result-card-value">PKR <span id="resCost">0</span></div><div class="result-card-unit">approximate</div></div>
-        </div>
-        <div class="results-note">Weight based on steel density 7850 kg/m&#179;. Bar weight per metre = (d&#178;/162) kg/m where d is diameter in mm. Always verify quantities with your structural engineer&#8217;s bar bending schedule.</div>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-rectangle" data-ad-slot="rebar-mid-rectangle" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">How to Use This Calculator</h2>
-      <div class="how-to-steps">
-        <div class="how-to-step anim-up"><div class="how-to-step-num">01</div><div class="how-to-step-title">Choose Element</div><div class="how-to-step-desc">Select your element type: slab, beam/column, or footing.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">02</div><div class="how-to-step-title">Enter Dimensions</div><div class="how-to-step-desc">Enter your dimensions and select bar diameter from the dropdown.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">03</div><div class="how-to-step-title">Set Spacing</div><div class="how-to-step-desc">Set bar spacing or count and choose your wastage factor.</div></div>
-        <div class="how-to-step anim-up"><div class="how-to-step-num">04</div><div class="how-to-step-title">Read Results</div><div class="how-to-step-desc">Get bar quantity, total length, total weight and optional cost.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="article-content">
-        <h2>How to Calculate Rebar Quantity for a Concrete Slab</h2>
-        <p>To calculate rebar for a slab, divide the slab width by bar spacing to get bars running in one direction, and the slab length by spacing for the other direction. Add 1 to each count for the edge bar. Multiply by the number of layers (single or double).</p>
-        <p><strong>Worked example:</strong> 6m &#215; 4m slab, 12mm bars at 150mm spacing, double layer. Bars in X = ceil(4/0.15) + 1 = 28. Bars in Y = ceil(6/0.15) + 1 = 41. Total = (28 + 41) &#215; 2 = 138 bars. With 500mm lap, total length &#8776; 138 &#215; avg 5.5m &#215; 1.05 wastage &#8776; 798m. Weight = 798 &#215; 0.888 = 709 kg.</p>
-
-        <h2>Standard Rebar Sizes and Weight Per Metre</h2>
-        <table>
-          <thead><tr><th>Dia (mm)</th><th>Weight (kg/m)</th><th>Common Use</th></tr></thead>
-          <tbody>
-            <tr><td>6</td><td>0.222</td><td>Stirrups, light mesh</td></tr>
-            <tr><td>8</td><td>0.395</td><td>Light slabs, links</td></tr>
-            <tr><td>10</td><td>0.617</td><td>Residential slabs</td></tr>
-            <tr><td>12</td><td>0.888</td><td>Standard slabs, beams</td></tr>
-            <tr><td>16</td><td>1.578</td><td>Beams, columns</td></tr>
-            <tr><td>20</td><td>2.466</td><td>Heavy structural</td></tr>
-            <tr><td>25</td><td>3.854</td><td>Large columns</td></tr>
-            <tr><td>32</td><td>6.313</td><td>Bridge structures</td></tr>
-          </tbody>
-        </table>
-
-        <h2>Minimum Concrete Cover Requirements</h2>
-        <p>Cover protects rebar from corrosion and provides fire resistance. Insufficient cover is one of the most common causes of structural deterioration.</p>
-        <table>
-          <thead><tr><th>Location</th><th>Min Cover</th></tr></thead>
-          <tbody>
-            <tr><td>Internal floor slab</td><td>25mm</td></tr>
-            <tr><td>External slab / wall</td><td>40mm</td></tr>
-            <tr><td>Foundation (ground contact)</td><td>50mm</td></tr>
-            <tr><td>Exposed to seawater</td><td>75mm</td></tr>
-          </tbody>
-        </table>
-
-        <h2>What Is Lap Length and Why Does It Matter?</h2>
-        <p>Reinforcing bars come in stock lengths of 6m or 12m. Where two bars must be joined, they overlap by a defined lap length to transfer stress. Standard lap = 40 &#215; bar diameter. For 12mm bar: 40 &#215; 12 = 480mm, rounded to 500mm. Seismic zones may require 50&#215;d or more. Laps should be staggered so all bars don&#8217;t join at the same section.</p>
-
-        <h2>Y Bar vs R Bar &#8212; Which Should You Use?</h2>
-        <p>Y bars (deformed/ribbed) have surface ridges for superior concrete bond. They are used for all structural reinforcement. R bars (round/plain) are smooth and used for stirrups, links and light mesh where bending is required. In Pakistan, Y10, Y12 and Y16 are the most commonly stocked sizes. Always specify grade 60 (420 MPa) for structural work.</p>
-
-        <h2>Bar Bending Schedule</h2>
-        <p>A bar bending schedule (BBS) is a detailed list of every bar mark, diameter, length, shape, and bend in a structure. This calculator provides quantity estimates; the actual BBS must come from structural drawings prepared by a qualified engineer. Never substitute a calculator estimate for a proper BBS on a real project.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <div class="faq-item"><button class="faq-question">How do I calculate how much rebar I need?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Divide the slab width by bar spacing to get bars in one direction, repeat for the other direction, then multiply total bars by bar length plus lap length. For beams, multiply the number of main bars by element length and add stirrup steel separately.</div></div>
-        <div class="faq-item"><button class="faq-question">What is the standard rebar spacing for a concrete slab?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Standard rebar spacing for residential slabs is 150mm to 200mm centre-to-centre in both directions. Heavily loaded slabs may use 100mm spacing. The exact spacing is specified by the structural engineer based on load calculations and code requirements.</div></div>
-        <div class="faq-item"><button class="faq-question">How heavy is 1 metre of 12mm rebar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">One metre of 12mm deformed steel bar weighs 0.888 kg. This is calculated using the standard formula: weight per metre = d&#178; / 162, where d is the diameter in mm. So 12 &#215; 12 / 162 = 0.888 kg/m.</div></div>
-        <div class="faq-item"><button class="faq-question">What rebar size should I use for a house slab in Pakistan?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">For standard residential house slabs in Pakistan, 10mm or 12mm Y-bars at 150mm spacing are most common. 12mm bars at 150mm c/c in both directions (double layer) is a typical specification for 125&#8211;150mm thick slabs on a solid sub-base.</div></div>
-        <div class="faq-item"><button class="faq-question">What is the minimum concrete cover for rebar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Minimum cover depends on exposure: 25mm for internal floor slabs, 40mm for external slabs and walls, 50mm for foundations in ground contact, and 75mm for marine exposure. In Pakistan residential construction, 25&#8211;40mm is standard practice.</div></div>
-        <div class="faq-item"><button class="faq-question">How do I calculate rebar weight?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Rebar weight per metre = (diameter in mm)&#178; / 162 in kg/m. Multiply this by the total length of all bars. For example, 100 metres of 12mm bar = 100 &#215; 0.888 = 88.8 kg. This formula is derived from steel density of 7850 kg/m&#179;.</div></div>
-        <div class="faq-item"><button class="faq-question">What is the difference between Y and R bar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Y bars (deformed/ribbed) have surface ridges that grip concrete better, providing superior bond strength for structural reinforcement. R bars (round/plain) are smooth and used mainly for stirrups, links, and light mesh where tight bending is needed.</div></div>
-        <div class="faq-item"><button class="faq-question">How do I calculate lap length for rebar?<span class="faq-arrow">&#9656;</span></button><div class="faq-answer">Standard lap length is 40 times the bar diameter. For 12mm bar: 40 &#215; 12 = 480mm, typically rounded to 500mm. In seismic zones, 50 times diameter or more may be required. Laps should be staggered and not all placed at the same cross-section.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="container"><div class="ad-placeholder ad-leaderboard" data-ad-slot="rebar-bottom-leaderboard" aria-hidden="true" role="presentation"></div></div>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Related Tools</h2>
-      <div class="related-tools-grid">
-        <a href="../concrete-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#127959;&#65039;</div><div class="tool-card-name">Concrete Volume Calculator</div><div class="tool-card-desc">Calculate concrete for slabs, columns, footings, stairs and tubes.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-        <a href="../concrete-mix-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#129514;</div><div class="tool-card-name">Concrete Mix Ratio Calculator</div><div class="tool-card-desc">Work out cement, sand and aggregate for any concrete grade.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-        <a href="../brick-calculator/" class="tool-card anim-up"><div class="tool-card-icon">&#129521;</div><div class="tool-card-name">Brick Calculator</div><div class="tool-card-desc">Estimate bricks, mortar and cement for any wall area.</div><div class="tool-card-arrow">Use Tool &#8594;</div></a>
-      </div>
-    </div>
-  </section>
-
-  <div id="footer"></div>
-  <script src="../../assets/js/main.js" defer></script>
-  <script src="rebar-calculator.js" defer></script>
+<div id="navbar"><nav aria-label="Main navigation" class="container"><a href="/">Home</a> · <a href="/tools/">Calculators</a> · <a href="/blog/">Guides</a> · <a href="/about/">About</a></nav></div>
+<section class="page-hero">
+<div class="hero-orb-1"></div><div class="hero-orb-2"></div>
+<div class="container">
+<div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools/">Calculators</a><span>/</span><span class="breadcrumb-current">Rebar Estimator</span></div>
+<div class="page-hero-badge">🔩 Steel Reinforcement</div>
+<h1>Rebar / Steel Bar<br/><span class="grad-text">Estimator</span></h1>
+<p>Calculate the exact quantity and total weight of steel reinforcement bars needed for any concrete element — slabs, beams, columns, and footings. Supports all standard bar diameters from 6mm to 40mm.</p>
+<div class="trust-chips">
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> All Bar Diameters</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Weight &amp; Quantity</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Lap Length Included</span>
+<span class="trust-chip"><span class="trust-chip-icon">✔</span> Metric &amp; Imperial</span>
+</div>
+</div>
+</section>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-leaderboard" data-ad-slot="rebar-top-leaderboard" role="presentation"></div></div>
+<section class="section">
+<div class="container">
+<div class="card">
+<div class="card-header"><h2 class="card-title">🔩 Calculator</h2></div>
+<div class="card-body">
+<label class="input-label">Unit System</label>
+<div class="unit-toggle">
+<button class="unit-toggle-btn active" data-unit="metric">Metric (m, mm)</button>
+<button class="unit-toggle-btn" data-unit="imperial">Imperial (ft, in)</button>
+</div>
+<div class="shape-tabs">
+<button class="shape-tab active" data-tab="slab"><span class="shape-tab-icon">■</span> Slab</button>
+<button class="shape-tab" data-tab="beam"><span class="shape-tab-icon">▬</span> Beam / Column</button>
+<button class="shape-tab" data-tab="footing"><span class="shape-tab-icon">▣</span> Footing</button>
+</div>
+<!-- SLAB -->
+<div class="input-panel active" data-panel="slab">
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="slabLength">Slab Length</label><input class="input-field" id="slabLength" min="0.1" step="0.1" type="number" value="6"/></div>
+<div class="input-group"><label class="input-label" for="slabWidth">Slab Width</label><input class="input-field" id="slabWidth" min="0.1" step="0.1" type="number" value="4"/></div>
+</div>
+<div class="input-row-2">
+<div class="input-group">
+<label class="input-label" for="slabBarDia">Bar Diameter (mm)</label>
+<select class="input-field" id="slabBarDia">
+<option value="6">6mm</option><option value="8">8mm</option><option value="10">10mm</option>
+<option selected="" value="12">12mm</option><option value="16">16mm</option><option value="20">20mm</option>
+<option value="25">25mm</option><option value="32">32mm</option><option value="40">40mm</option>
+</select>
+</div>
+<div class="input-group"><label class="input-label" for="slabSpacing">Spacing (mm)</label><input class="input-field" id="slabSpacing" min="50" step="10" type="number" value="150"/></div>
+</div>
+<label class="input-label">Layers</label>
+<div class="seg-control" data-group="layers">
+<button class="seg-btn" data-value="1">Single</button>
+<button class="seg-btn active" data-value="2">Double ★</button>
+</div>
+<div class="input-group"><label class="input-label" for="slabLap">Lap Length (mm)</label><input class="input-field" id="slabLap" min="0" step="10" type="number" value="500"/><span class="input-hint">Standard lap = 40× bar diameter (e.g. 12mm → 480mm)</span></div>
+</div>
+<!-- BEAM -->
+<div class="input-panel" data-panel="beam">
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="beamLength">Element Length</label><input class="input-field" id="beamLength" min="0.1" step="0.1" type="number" value="5"/></div>
+<div class="input-group"><label class="input-label" for="beamBars">Number of Main Bars</label><input class="input-field" id="beamBars" min="1" step="1" type="number" value="4"/></div>
+</div>
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="beamWidth">Section Width (m)</label><input class="input-field" id="beamWidth" min="0.1" step="0.05" type="number" value="0.3"/></div>
+<div class="input-group"><label class="input-label" for="beamHeight">Section Height (m)</label><input class="input-field" id="beamHeight" min="0.1" step="0.05" type="number" value="0.5"/></div>
+</div>
+<div class="input-row-2">
+<div class="input-group">
+<label class="input-label" for="beamBarDia">Main Bar Diameter</label>
+<select class="input-field" id="beamBarDia">
+<option value="10">10mm</option><option value="12">12mm</option>
+<option selected="" value="16">16mm</option><option value="20">20mm</option><option value="25">25mm</option><option value="32">32mm</option>
+</select>
+</div>
+<div class="input-group">
+<label class="input-label" for="stirrupDia">Stirrup Diameter</label>
+<select class="input-field" id="stirrupDia">
+<option value="6">6mm</option><option value="8">8mm</option><option selected="" value="10">10mm</option>
+</select>
+</div>
+</div>
+<div class="input-group"><label class="input-label" for="stirrupSpacing">Stirrup Spacing (mm)</label><input class="input-field" id="stirrupSpacing" min="50" step="10" type="number" value="200"/></div>
+</div>
+<!-- FOOTING -->
+<div class="input-panel" data-panel="footing">
+<div class="input-row-2">
+<div class="input-group"><label class="input-label" for="footLength">Footing Length</label><input class="input-field" id="footLength" min="0.1" step="0.1" type="number" value="3"/></div>
+<div class="input-group"><label class="input-label" for="footWidth">Footing Width</label><input class="input-field" id="footWidth" min="0.1" step="0.1" type="number" value="3"/></div>
+</div>
+<div class="input-row-2">
+<div class="input-group">
+<label class="input-label" for="footBarDia">Bar Diameter</label>
+<select class="input-field" id="footBarDia">
+<option value="10">10mm</option><option selected="" value="12">12mm</option><option value="16">16mm</option><option value="20">20mm</option>
+</select>
+</div>
+<div class="input-group"><label class="input-label" for="footSpacing">Spacing (mm)</label><input class="input-field" id="footSpacing" min="50" step="10" type="number" value="200"/></div>
+</div>
+</div>
+<div class="wastage-section">
+<label class="input-label">Wastage Allowance</label>
+<div class="seg-control" data-group="wastage">
+<button class="seg-btn active" data-value="5">5% ★</button>
+<button class="seg-btn" data-value="10">10%</button>
+<button class="seg-btn" data-value="15">15%</button>
+</div>
+</div>
+<button class="advanced-toggle" type="button"><span class="advanced-toggle-arrow">▸</span> Optional: Steel Price Estimate</button>
+<div class="advanced-body">
+<div class="input-group"><label class="input-label" for="steelPrice">Price per kg (PKR)</label><input class="input-field" id="steelPrice" min="0" placeholder="e.g. 280" type="number"/></div>
+</div>
+<div class="calc-actions"><button class="btn btn-primary btn-lg" id="calcBtn">Calculate Rebar →</button></div>
+</div>
+</div>
+<div class="results-box" id="resultsBox">
+<div class="results-grid">
+<div class="result-card primary"><div class="result-card-label">TOTAL BARS REQUIRED</div><div class="result-card-value" id="resTotalBars">0</div><div class="result-card-unit">bars (rounded up)</div></div>
+<div class="result-card"><div class="result-card-label">TOTAL LENGTH OF STEEL</div><div class="result-card-value"><span id="resTotalLength">0</span> <small>m</small></div><div class="result-card-unit">metres</div></div>
+<div class="result-card"><div class="result-card-label">TOTAL WEIGHT</div><div class="result-card-value"><span id="resTotalWeightKg">0</span> <small>kg</small></div><div class="result-card-unit">kilograms</div></div>
+<div class="result-card"><div class="result-card-label">TOTAL WEIGHT</div><div class="result-card-value"><span id="resTotalWeightT">0</span> <small>t</small></div><div class="result-card-unit">tonnes</div></div>
+<div class="result-card" id="resSpacingCard"><div class="result-card-label">BAR SPACING</div><div class="result-card-value"><span id="resSpacing">0</span> <small>mm</small></div><div class="result-card-unit">centre to centre</div></div>
+<div class="result-card hidden" id="resStirrupCard"><div class="result-card-label">STIRRUP COUNT</div><div class="result-card-value" id="resStirrupCount">0</div><div class="result-card-unit">stirrups</div></div>
+<div class="result-card hidden" id="resStirrupLenCard"><div class="result-card-label">STIRRUP TOTAL LENGTH</div><div class="result-card-value"><span id="resStirrupLen">0</span> <small>m</small></div><div class="result-card-unit">metres</div></div>
+<div class="result-card hidden" id="resCostCard"><div class="result-card-label">ESTIMATED COST</div><div class="result-card-value">PKR <span id="resCost">0</span></div><div class="result-card-unit">approximate</div></div>
+</div>
+<div class="results-note">Weight based on steel density 7850 kg/m³. Bar weight per metre = (d²/162) kg/m where d is diameter in mm. Always verify quantities with your structural engineer’s bar bending schedule.</div>
+</div>
+</div>
+</section><section class="section"><div class="container prose"><h2>Rebar calculator</h2><p>Use this calculator to estimate the amount (number), length and theoretical mass of rebar needed for concrete components – for example, slabs, beams and foundations.</p><p>Provide details about a concrete component and rebar as defined on approved plans.</p><p>The calculator will then provide some indicative information relating to the rebar – for example, number of bars, spacing and length – along with any extra material added to allow for cutting.</p><p>This information can be used to help order rebar and prepare costings for your project. It can also be used to check initial rebar calculations.</p><p>Note – This calculator does not design rebar or assess whether a concrete component is safe.</p><p>What is rebar?</p><p>Rebar refers to reinforcing bars.</p><p>Steel is embedded within concrete to assist in resisting forces which concrete may not be able to effectively resist.</p><p>Depending on the type of concrete component, loading and structural design, different rebar configurations will be used.</p><p>Various types of rebar may be used – for example, main bars, secondary bars and stirrups (amongst other options).</p><p>Approved structural plans should be referred to to identify the correct rebar size, spacing and fixing details.</p><h2>How to use the rebar calculator</h2><p>Identify the type of concrete component.</p><p>Select either metric or imperial units.</p><p>Enter details of the concrete component.</p><p>Enter the rebar size and spacing details (as defined on approved structural plans).</p><p>Enter the number of rebar layers (or main bars – where appropriate).</p><p>Enter details of rebar laps, hooks and other details (where possible).</p><p>Also enter an extra allowance to allow for cutting and material wastage.</p><p>Optionally enter the price (per kg) charged by a steel supplier to help estimate the cost of rebar.</p><p>Click to calculate and then compare with rebar details provided on approved plans.</p><h2>Understanding rebar spacing</h2><p>Rebar spacing defines the centre-to-centre distance between adjacent bars.</p><p>For example, rebar defined to be at 150mm centres indicates that the centre of each bar is separated from the centre of neighbouring bars by 150mm.</p><p>This is distinct from the space between bars (i.e., between the outer surfaces of adjacent bars).</p><p>For 12mm diameter bars with a centre-to-centre spacing of 150mm:</p><p>Space between bars = 150 – 12 = 138mm.</p><p>Whilst centre-to-centre spacing is used by the calculator to estimate the number of bars required, it does not assess whether this spacing is appropriate for a particular concrete component.</p><h2>Calculating number of rebar bars</h2><p>For a basic configuration of evenly spaced bars, an estimated number of bars can be calculated using the distance between the centres of the first and last bars.</p><p>Number of bars = (Distribution distance ÷ Specified spacing) rounded up + 1.</p><p>The extra bar allows for rebar to be placed at both ends of the distribution distance.</p><p>For instance, if the distance between centres of the first and last bars was 3 metres, and the maximum rebar spacing (as defined) was 150mm:</p><p>Convert spacing to metres – 150 ÷ 1,000 = 0.15m</p><p>Number of bars = 3 ÷ 0.15 + 1 = 21</p><p>(Note – If the result of dividing two numbers is not a whole number then round up before adding in the extra bar.)</p><p>Bars should be positioned according to details provided on approved structural plans (including details relating to concrete cover and ends).</p><h2>Worked example – slab rebar</h2><p>An approved rebar configuration defines a rectangular shaped slab with the following basic rebar detail:</p><p>Length of bars (first direction) – 4 metres.</p><p>Length of bars (second direction) – 3 metres.</p><p>Distribution distance (first direction) – 3 metres.</p><p>Distribution distance (second direction) – 4 metres.</p><p>Bar size – 12mm.</p><p>Maximum bar spacing – 150mm (both directions).</p><p>Number of rebar layers – 1.</p><p>(Note – In this example, component dimensions relate to the defined rebar details – not necessarily the full concrete component dimensions.)</p><p>No rebar laps, hooks or curves are defined.</p><p>Step 1 – Convert spacing to metres.</p><p>150mm = 0.15m.</p><p>Step 2 – Calculate number of 4 metre long bars.</p><p>3 ÷ 0.15 = 20</p><p>Number of bars = 20 + 1 = 21.</p><p>Step 3 – Calculate number of 3 metre long bars.</p><p>4 ÷ 0.15 ≈ 26.67</p><p>Again round up to the nearest whole number (27) and add 1.</p><p>Number of bars = 28.</p><p>Step 4 – Calculate total bar length.</p><p>First direction – 21 × 4 = 84 metres.</p><p>Second direction – 28 × 3 = 84 metres.</p><p>Total bar length = 84 + 84 = 168 metres.</p><p>Step 5 – Calculate theoretical rebar mass.</p><p>Approximate rebar mass per metre (for 12mm bars):</p><p>12 x 12 ÷ 162 ≈ 0.889kg/m.</p><p>Total mass = 168 × 0.889 ≈ 149.33kg.</p><p>Step 6 – Add 5% extra material allowance.</p><p>× 1.05 ≈ 156.80kg.</p><p>(Note – This does not include any allowance for cutting to specific stock bar lengths.)</p><p>This worked example provides an indication of how to estimate rebar requirements for a particular rebar configuration. However, this is not advised as a method for defining rebar for slabs.</p><h2>Single and multi-layer rebar</h2><p>Some concrete components have just one rebar layer. Others have more than one, with rebar at different levels.</p><p>If two rebar layers have the same rebar configuration then double the number of bars (for one layer) to estimate the total number of bars for both layers.</p><p>Continuing with the earlier example:</p><p>Total length for one layer = 168 metres.</p><p>Total length for two (identical) layers = 168 × 2 = 336 metres.</p><p>However, rebar at different levels may utilise different sized bars and/or different bar spacings. Also, bar lengths may differ between upper and lower rebar layers.</p><p>Where rebar configurations differ, calculate the number of bars for each rebar level separately.</p><p>As mentioned above, the number and configuration of rebar layers should be sourced from approved structural plans.</p><h2>Calculating rebar mass</h2><p>The theoretical mass of round rebar can be estimated from both the bar diameter and length.</p><p>Area = π × diameter2 ÷ 4.</p><p>Mass = Area × length × steel density.</p><p>Using an assumed value for steel density of ~7,850kg/m³, the following simple equation can be used to estimate mass per metre:</p><p>Mass per metre ≈ diameter2 ÷ 162.</p><p>Diameter must be given in mm.</p><p>Mass will then be given in kg/m.</p><p>For example, 16mm diameter rebar has theoretical mass of approximately:</p><p>16 x 16 ÷ 162 ≈ 1.580kg/m.</p><p>For a 12 metre long bar, mass would be approximately:</p><p>× 12 ≈ 18.96kg.</p><p>Actual rebar masses may vary slightly due to variations in both manufacturing and steel characteristics.</p><h2>Common rebar bar masses</h2><p>Approximate theoretical masses for various bar sizes are:</p><p>8mm – 0.395kg/m.</p><p>10mm – 0.617kg/m.</p><p>12mm – 0.889kg/m.</p><p>16mm – 1.580kg/m.</p><p>20mm – 2.469kg/m.</p><p>25mm – 3.858kg/m.</p><p>32mm – 6.321kg/m.</p><p>These values are based on the above simplified equation for theoretical mass.</p><p>Again, these should not be used in place of details provided by steel suppliers and/or approved rebar details.</p><h2>Estimating beam rebar</h2><p>Reinforced concrete beams often incorporate both main bars (longitudinal bars) and cross bars (such as stirrups) as part of their rebar systems.</p><p>Main bar numbers can be used along with defined bar cut lengths to estimate total length of main bars.</p><p>For example, if an approved rebar detail defines four main bars (each to be cut to 5 metres in length):</p><p>Total bar length = 4 × 5 = 20 metres.</p><p>If rebar size was 16mm:</p><p>Estimated mass = 20 × 1.580 ≈ 31.60kg.</p><h2>(Note – This example does not include stirrups or other rebar.)</h2><p>Actual bar cut lengths may include details such as rebar laps, curves and hooks (as defined on approved plans) amongst other things.</p><h2>Estimating number of stirrups</h2><p>Cross bars (stirrups) are also used as part of rebar systems – for example, within concrete beams.</p><p>Number of stirrups depends upon both the defined distribution distance and bar spacing.</p><p>Again, for a simple uniform configuration:</p><p>Number of stirrups = (Distribution distance ÷ Specified spacing) rounded up + 1.</p><p>For instance, if the distance between the first and last stirrup positions (as defined) was 4 metres and the maximum bar spacing was 200mm:</p><p>Spacing = 0.2 metres.</p><p>Number of stirrups = 4 ÷ 0.2 + 1 = 21.</p><p>If the approved rebar cutting details define that each stirrup is to be cut to 1.2 metres in length:</p><p>Total stirrup length = 21 × 1.2 = 25.2 metres.</p><p>For 10mm diameter rebar:</p><p>Estimated mass = 25.2 × (10x10 ÷ 162) ≈ 15.56kg.</p><p>As noted above, concrete beams may utilise different rebar spacing areas – particularly around areas such as supports. These areas should be assessed separately using approved plan details.</p><h2>Rebar laps, hooks and curves</h2><p>Rebar may require laps, hooks and curved sections – amongst other details.</p><p>These can affect (and even increase) the total length of rebar that needs to be cut.</p><p>As mentioned above, there is no single ‘correct’ lap length for all reinforced concrete components – as this will depend on factors such as bar size, steel characteristics and structural details (amongst other considerations).</p><p>Similarly, whilst it may appear straightforward to calculate rebar cut lengths for stirrups by simply adding together external beam dimensions, this is not always accurate.</p><p>Concrete cover, bar size and hook details (amongst other details) should be taken into account. Always refer to approved rebar cutting details (or verified cut lengths if available) for precise information.</p><h2>Estimating foundation rebar</h2><p>Foundations may incorporate rebar in more than one direction. Additional rebar may also be provided around features such as columns (and other structural features).</p><p>To estimate rebar requirements, calculate separately for each set of like bars.</p><p>For each set of bars identify:</p><p>Bar size.</p><p>Number of bars.</p><p>Cut length of each bar.</p><p>Then calculate total length and theoretical mass.</p><p>Add together the masses for all sets of rebar to provide an estimated total mass.</p><p>Never assume that rebar details suitable for one foundation will also be suitable for another – particularly if the dimensions and/or loading conditions differ between foundations.</p><h2>Stock bar lengths and cutting</h2><p>Rebar is typically supplied in fixed lengths (known as stock lengths). Again, these stock lengths will vary between different steel suppliers.</p><p>Often, the total length of rebar required for a project will not exactly equate to the number of stock bars that need to be ordered.</p><p>For example, if a project required seven 5 metre lengths of rebar:</p><p>Total required length = 7 × 5 = 35 metres.</p><p>If stock bar lengths were 12 metres, then each stock bar could be cut into two full 5 metre lengths. Thus four stock bars would be needed to supply the seven required lengths.</p><p>Total stock bar length to order = 4 × 12 = 48 metres.</p><p>Any leftover stock bar lengths may be re-used (provided they are of suitable size and condition).</p><p>As mentioned above, a cutting list can be helpful in minimising rebar wastage. It can also assist when ordering rebar.</p><h2>Estimating rebar cost</h2><p>Rebar cost can be estimated by multiplying the total rebar mass (for purchase) by the price per kilo charged by a steel supplier.</p><p>For example, if an estimated rebar mass to be ordered was 156.8kg and a (hypothetical) steel supplier charged PKR250 per kg:</p><p>Estimated cost = 156.8 × 250 = PKR39,200.</p><p>If a steel supplier provided prices based on the cost per metric tonne then convert either the rebar mass or the price to ensure units match.</p><p>Note – 1 metric tonne = 1000kg.</p><p>Again, the price given in this example is not a current supplier price.</p><p>Other costs may apply – for example, for transporting, cutting, shaping and fixing rebar.</p><h2>Common errors when estimating rebar</h2><p>Confusing bar spacing (space between bars) with centre-to-centre spacing.</p><p>Not taking into account concrete cover.</p><p>Concrete component dimensions may not match both rebar details and cut rebar lengths.</p><p>Overlooking the need for additional rebar layers.</p><p>Both upper and lower rebar may need to be assessed separately.</p><p>Applying the same rebar lap length to all bars.</p><p>Rebar laps (and fixings) should adhere to approved structural details.</p><p>Disregarding variations in stirrup spacing.</p><p>As mentioned above, different rebar spacing areas may be utilised within beams – particularly around support areas.</p><p>Estimating how many stock bars to order based solely on total rebar length.</p><p>Cutting requirements can influence the number of full stock bars that need to be ordered.</p><p>Confusing rebar quantities with assessment of rebar suitability.</p><p>Whilst it is possible to estimate how much rebar is required, this does not indicate whether or not a rebar design is appropriate (safe).</p><h2>Frequently asked questions</h2><p>What is the mass per metre of 12mm rebar?</p><p>Approximately 0.889kg/m.</p><p>What does rebar at 150mm centres mean?</p><p>It indicates that centres of neighbouring bars are 150mm apart.</p><p>Can I use this calculator to estimate rebar requirements for a concrete slab?</p><p>Yes – enter rebar and component details to estimate rebar requirements.</p><p>Can I use this calculator to estimate the number of beam stirrups?</p><p>Yes (for initial estimates). Again, approved structural details should be used to source accurate information regarding both rebar spacing areas and cut lengths.</p><p>Does this calculator provide suitable rebar bar sizes?</p><p>No. Bar sizes should be defined as part of structural design.</p><p>How do I convert rebar mass to tonnes?</p><p>Divide the total estimated rebar mass (in kg) by 1000.</p><p>Can I replace an approved bar cutting list with this calculator?</p><p>No. Approved bar cutting lists provide detailed information on both rebar quantities and cut lengths. Whilst this calculator can assist with both estimating and checking rebar requirements, it should not be used to replace approved bar cutting lists.</p><p>Should I add extra rebar to allow for cutting waste?</p><p>Whilst it may be helpful to do so, allowances for extra rebar should be based on actual stock bar lengths and cutting requirements.</p><h2>Related calculators</h2><p>Use the Steel Weight Calculator to estimate theoretical masses for other steel products (bars and sections).</p><p>Use the Concrete Volume Calculator to estimate volumes of concrete required for reinforced concrete components.</p><p>Use the Excavation Calculator to estimate earth to be excavated for foundation work.</p><p><a href="/tools/">All calculators</a> · <a href="/blog/">Construction guides</a></p></div></section>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-rectangle" data-ad-slot="rebar-mid-rectangle" role="presentation"></div></div>
+<div class="container"><div aria-hidden="true" class="ad-placeholder ad-leaderboard" data-ad-slot="rebar-bottom-leaderboard" role="presentation"></div></div>
+<div id="footer"><footer class="container"><a href="/privacy-policy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a></footer></div>
+<script defer="" src="../../assets/js/main.js"></script>
+<script defer="" src="rebar-calculator.js"></script>
 </body>
 </html>

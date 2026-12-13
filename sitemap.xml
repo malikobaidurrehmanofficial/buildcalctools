@@ -1,42 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core pages -->
-  <url><loc>https://buildcalctools.site/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/about/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/contact/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/terms/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/privacy-policy/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/disclaimer/</loc><lastmod>2026-10-17</lastmod></url>
-
-  <!-- Tools -->
-  <url><loc>https://buildcalctools.site/tools/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/concrete-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/concrete-mix-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/rebar-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/brick-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/mortar-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/block-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/steel-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/beam-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/excavation-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/fill-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/asphalt-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/paint-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/flooring-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/tools/roof-calculator/</loc><lastmod>2026-10-17</lastmod></url>
-
-  <!-- Blog -->
-  <url><loc>https://buildcalctools.site/blog/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/how-to-calculate-concrete-volume/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/brick-and-mortar-calculator-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/steel-weight-calculation-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/rebar-spacing-cover-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/excavation-cut-fill-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/mortar-mix-ratio-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/paint-coverage-calculation-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/flooring-calculator-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/beam-load-calculation-guide/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/construction-wastage-allowances/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/concrete-mix-grades-explained/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://buildcalctools.site/blog/how-to-read-construction-drawings/</loc><lastmod>2026-10-17</lastmod></url>
+<url><loc>https://buildcalctools.site/about/</loc></url>
+<url><loc>https://buildcalctools.site/blog/beam-load-calculation-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/brick-and-mortar-calculator-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/concrete-mix-grades-explained/</loc></url>
+<url><loc>https://buildcalctools.site/blog/construction-wastage-allowances/</loc></url>
+<url><loc>https://buildcalctools.site/blog/excavation-cut-fill-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/flooring-calculator-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/how-to-calculate-concrete-volume/</loc></url>
+<url><loc>https://buildcalctools.site/blog/how-to-read-construction-drawings/</loc></url>
+<url><loc>https://buildcalctools.site/blog/</loc></url>
+<url><loc>https://buildcalctools.site/blog/mortar-mix-ratio-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/paint-coverage-calculation-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/rebar-spacing-cover-guide/</loc></url>
+<url><loc>https://buildcalctools.site/blog/steel-weight-calculation-guide/</loc></url>
+<url><loc>https://buildcalctools.site/contact/</loc></url>
+<url><loc>https://buildcalctools.site/disclaimer/</loc></url>
+<url><loc>https://buildcalctools.site/</loc></url>
+<url><loc>https://buildcalctools.site/privacy-policy/</loc></url>
+<url><loc>https://buildcalctools.site/terms/</loc></url>
+<url><loc>https://buildcalctools.site/tools/asphalt-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/beam-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/block-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/brick-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/cement-bag-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/concrete-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/concrete-mix-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/construction-cost-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/excavation-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/fill-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/flooring-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/</loc></url>
+<url><loc>https://buildcalctools.site/tools/marla-kanal-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/mortar-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/paint-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/plaster-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/rebar-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/roof-calculator/</loc></url>
+<url><loc>https://buildcalctools.site/tools/steel-calculator/</loc></url>
 </urlset>

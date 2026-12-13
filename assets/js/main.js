@@ -48,11 +48,11 @@ function buildNav(B) {
   return `
 <nav class="navbar" id="mainNavbar">
   <div class="container navbar-inner">
-    <a href="${B}index.html" class="nav-logo">
+    <a href="${B}" class="nav-logo">
       <img src="${B}assets/img/logo.png" alt="BuildCalcTools" class="nav-logo-img">
     </a>
     <div class="nav-links" id="navLinks">
-      <a href="${B}index.html">Home</a>
+      <a href="${B}">Home</a>
       <a href="${B}tools/">Calculators</a>
       <a href="${B}blog/">Blog</a>
       <a href="${B}about/">About</a>
@@ -75,7 +75,7 @@ function buildFooter(B) {
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="${B}index.html" class="nav-logo">
+        <a href="${B}" class="nav-logo">
           <img src="${B}assets/img/logo.png" alt="BuildCalcTools" class="nav-logo-img">
         </a>
         <p>Free construction calculators for engineers, contractors and builders. No signup ever required.</p>

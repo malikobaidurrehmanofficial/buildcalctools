@@ -93,7 +93,7 @@
       cement = grade.cement;
       sand   = grade.sand;
       agg    = grade.agg;
-      gradeLabel = grade.label;
+      gradeLabel = `${cement}:${sand}:${agg} nominal ratio`;
     } else {
       cement = parseFloat($('#customCement').value) || 1;
       sand   = parseFloat($('#customSand').value) || 1.5;
@@ -111,7 +111,7 @@
     const bagSize = parseInt($('.seg-control[data-group="bag"] .seg-btn.active').dataset.value) || 50;
 
     /* Wastage */
-    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value) || 5;
+    const wastage = parseInt($('.seg-control[data-group="wastage"] .seg-btn.active').dataset.value);
 
     /* W/C ratio */
     const wcRatio = parseFloat($('#wcRatio').value) || 0.50;
